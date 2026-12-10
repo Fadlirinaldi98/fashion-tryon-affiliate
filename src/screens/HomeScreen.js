@@ -48,10 +48,10 @@ export default function HomeScreen({ navigation }) {
 
       <View style={styles.infoBox}>
         <Text style={styles.infoTitle}>💡 Cara Kerja</Text>
-        <Text style={styles.infoText}>1. Isi API key Freepik / Magnific di tab Buat Konten (sekali saja)</Text>
-        <Text style={styles.infoText}>2. Tulis nama produk + pilih foto produknya</Text>
-        <Text style={styles.infoText}>3. Pilih gaya, lalu Generate Gambar atau Video</Text>
-        <Text style={styles.infoText}>4. Hasilnya tersimpan di Galeri — unduh dan posting ke TikTok</Text>
+        <Text style={styles.infoText}>1. Isi API key Gemini gratis di tab Buat Konten (sekali saja)</Text>
+        <Text style={styles.infoText}>2. Isi link + nama produk, pilih foto produk, karakter, dan pose referensi</Text>
+        <Text style={styles.infoText}>3. Tekan Generate — karakter memakai produkmu dengan pose referensi</Text>
+        <Text style={styles.infoText}>4. Hasilnya tersimpan di Galeri — siap posting ke TikTok</Text>
       </View>
     </ScrollView>
   );

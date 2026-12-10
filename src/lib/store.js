@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const KEY_API = 'freepik_api_key';
+const KEY_API = 'gemini_api_key';
 const KEY_GALLERY = 'gallery_items';
 
 export async function getApiKey() {
@@ -27,6 +27,7 @@ export async function getGallery() {
 export async function addGalleryItem(item) {
   const items = await getGallery();
   items.unshift(item);
-  await AsyncStorage.setItem(KEY_GALLERY, JSON.stringify(items.slice(0, 100)));
+  // Hasil gambar disimpan sebagai data URI — batasi jumlahnya agar penyimpanan tidak penuh
+  await AsyncStorage.setItem(KEY_GALLERY, JSON.stringify(items.slice(0, 30)));
   return items;
 }

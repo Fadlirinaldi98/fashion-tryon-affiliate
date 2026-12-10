@@ -37,9 +37,11 @@ export default function GalleryScreen() {
               {item.type === 'image' ? 'Gambar' : 'Video'} ·{' '}
               {new Date(item.createdAt).toLocaleDateString('id-ID')}
             </Text>
-            <TouchableOpacity onPress={() => Linking.openURL(item.url)}>
-              <Text style={styles.open}>Buka / Unduh →</Text>
-            </TouchableOpacity>
+            {!!item.link && (
+              <TouchableOpacity onPress={() => Linking.openURL(item.link)}>
+                <Text style={styles.open}>🔗 Link produk →</Text>
+              </TouchableOpacity>
+            )}
           </View>
         </View>
       ))}

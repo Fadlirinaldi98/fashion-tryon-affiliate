@@ -20,13 +20,13 @@ export default function HomeScreen({ navigation }) {
   return (
     <ScrollView style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.title}>Fashion Try-On</Text>
-        <Text style={styles.subtitle}>Coba pakaian secara virtual, dapatkan komisi dari penjualan</Text>
+        <Text style={styles.title}>Fashion Affiliate Studio</Text>
+        <Text style={styles.subtitle}>Buat gambar & video affiliate TikTok dari produkmu</Text>
         <TouchableOpacity
           style={styles.tryButton}
-          onPress={() => navigation.navigate('Camera')}
+          onPress={() => navigation.navigate('Generate')}
         >
-          <Text style={styles.tryButtonText}>📸 Coba Sekarang</Text>
+          <Text style={styles.tryButtonText}>✨ Buat Konten Sekarang</Text>
         </TouchableOpacity>
       </View>
 
@@ -48,9 +48,10 @@ export default function HomeScreen({ navigation }) {
 
       <View style={styles.infoBox}>
         <Text style={styles.infoTitle}>💡 Cara Kerja</Text>
-        <Text style={styles.infoText}>1. Pilih produk yang kamu suka</Text>
-        <Text style={styles.infoText}>2. Coba secara virtual lewat kamera</Text>
-        <Text style={styles.infoText}>3. Bagikan kode referral-mu dan dapatkan komisi 15%</Text>
+        <Text style={styles.infoText}>1. Isi API key Freepik / Magnific di tab Buat Konten (sekali saja)</Text>
+        <Text style={styles.infoText}>2. Tulis nama produk + pilih foto produknya</Text>
+        <Text style={styles.infoText}>3. Pilih gaya, lalu Generate Gambar atau Video</Text>
+        <Text style={styles.infoText}>4. Hasilnya tersimpan di Galeri — unduh dan posting ke TikTok</Text>
       </View>
     </ScrollView>
   );

@@ -11,12 +11,12 @@
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
-      "versionCode": 1
+      "versionCode": 2
     },
     "ios": {
       "supportsTablet": true
     },
-    "name": "Fashion Try-On Affiliate",
+    "name": "Fashion Affiliate Studio",
     "orientation": "portrait",
     "plugins": [
       [
@@ -24,11 +24,17 @@
         {
           "cameraPermission": "Izinkan Fashion Try-On mengakses kamera agar kamu bisa mencoba pakaian secara virtual."
         }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Izinkan aplikasi mengakses foto produk untuk membuat konten affiliate."
+        }
       ]
     ],
     "scheme": "fashiontryon",
     "slug": "fashion-tryon-affiliate",
     "userInterfaceStyle": "light",
-    "version": "1.0.0"
+    "version": "1.1.0"
   }
 }

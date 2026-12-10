@@ -3,7 +3,8 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
 import HomeScreen from './src/screens/HomeScreen';
-import CameraScreen from './src/screens/CameraScreen';
+import GenerateScreen from './src/screens/GenerateScreen';
+import GalleryScreen from './src/screens/GalleryScreen';
 import AffiliateScreen from './src/screens/AffiliateScreen';
 import ProfileScreen from './src/screens/ProfileScreen';
 
@@ -19,33 +20,30 @@ export default function App() {
           tabBarInactiveTintColor: '#999',
         }}
       >
-        <Tab.Screen 
-          name="Home" 
+        <Tab.Screen
+          name="Home"
           component={HomeScreen}
-          options={{
-            title: 'Fashion Try-On',
-          }}
+          options={{ title: 'Produk' }}
         />
-        <Tab.Screen 
-          name="Camera" 
-          component={CameraScreen}
-          options={{
-            title: 'Try On',
-          }}
+        <Tab.Screen
+          name="Generate"
+          component={GenerateScreen}
+          options={{ title: 'Buat Konten' }}
         />
-        <Tab.Screen 
-          name="Affiliate" 
+        <Tab.Screen
+          name="Gallery"
+          component={GalleryScreen}
+          options={{ title: 'Galeri' }}
+        />
+        <Tab.Screen
+          name="Affiliate"
           component={AffiliateScreen}
-          options={{
-            title: 'Affiliates',
-          }}
+          options={{ title: 'Affiliates' }}
         />
-        <Tab.Screen 
-          name="Profile" 
+        <Tab.Screen
+          name="Profile"
           component={ProfileScreen}
-          options={{
-            title: 'Profile',
-          }}
+          options={{ title: 'Profile' }}
         />
       </Tab.Navigator>
     </NavigationContainer>

@@ -1,9 +1,11 @@
 {
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
     "@react-navigation/bottom-tabs": "^7.22.1",
     "@react-navigation/native": "^7.5.3",
     "expo": "^58.1.2",
     "expo-camera": "~58.0.14",
+    "expo-image-picker": "~58.0.10",
     "react": "19.3.0",
     "react-native": "0.88.2",
     "react-native-safe-area-context": "~5.11.1",
@@ -17,10 +19,10 @@
   "name": "fashion-tryon-affiliate",
   "private": true,
   "scripts": {
-    "android": "expo start --android",
+    "android": "expo run:android",
     "build-android": "eas build --platform android",
     "build-apk": "eas build --platform android --profile preview",
-    "ios": "expo start --ios",
+    "ios": "expo run:ios",
     "start": "expo start",
     "web": "expo start --web"
   },
